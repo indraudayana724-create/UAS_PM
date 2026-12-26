@@ -1,0 +1,20 @@
+{
+  "project_title": "Klasifikasi Risiko Gagal Jantung Menggunakan Logistic Regression",
+  "student_name": "I Made Indra Udayana",
+  "nim": "2413231025",
+  "class": "Informatika (Semester V)",
+  "course": "Pembelajaran Mesin",
+  "lecturer": "I Made Anom Mahartha Dinata, S.Kom., M.Kom.",
+  "random_seed": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "primary_metric": "f1",
+  "threshold": 0.5,
+  "c_grid": [0.01, 0.1, 1.0, 10.0],
+  "best_C": 1.0,
+  "numeric_features": ["Umur", "Tekanan_Darah", "Kolesterol"],
+  "categorical_features": ["Gula_Darah", "Merokok"],
+  "target": "Gagal_Jantung",
+  "data_path": "data/dataset_jantung_mentah.csv",
+  "model_path": "models/model_gagal_jantung_logreg.pkl"
+}
